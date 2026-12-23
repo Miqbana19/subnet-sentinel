@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>Subnet Sentinel — netuid 999</title>
+<style>body{font-family:system-ui;margin:2rem;background:#0b1020;color:#e6e9f5}
+table{border-collapse:collapse}td{border:1px solid #334;padding:.4rem .6rem}
+.score{font-size:2.5rem;font-weight:700}</style></head><body>
+<h1>Subnet Sentinel</h1><p>netuid 999 @ block 5000000 ·
+32 neurons · 6 validators</p>
+<p class="score">40.1/100</p><ul><li>stake_hhi: 0.1515</li><li>emission_hhi: 0.039</li><li>incentive_gini_miners: 0.3192</li><li>active_ratio: 0.9688</li><li>total_stake: 30937.77</li><li>total_emission: 880.06</li></ul>
+<table><tr><td><b>Severity</b></td><td><b>Kind</b></td><td><b>Finding</b></td></tr>
+<tr><td>critical</td><td>weight_copying</td><td>Validators 0 and 1 set near-identical weights (cosine 1.0000 &gt;= 0.98): likely weight copying.</td></tr><tr><td>critical</td><td>weight_copying</td><td>Validators 1 and 2 set near-identical weights (cosine 0.9995 &gt;= 0.98): likely weight copying.</td></tr><tr><td>critical</td><td>weight_copying</td><td>Validators 0 and 2 set near-identical weights (cosine 0.9995 &gt;= 0.98): likely weight copying.</td></tr><tr><td>warn</td><td>collusion_ring</td><td>3 validators form a high-similarity weight ring (cosine &gt;= 0.9): [0, 1, 2].</td></tr><tr><td>warn</td><td>inactive_validator</td><td>Validator 4 holds a permit but is inactive; its stake still shapes consensus.</td></tr><tr><td>info</td><td>validator_no_weights</td><td>Validator 4 set no weights in this snapshot.</td></tr><tr><td>warn</td><td>emission_without_incentive</td><td>Miner 20 earns emission 42.0 with zero incentive.</td></tr><tr><td>info</td><td>deregistration_risk</td><td>Lowest-emission neurons at deregistration risk: [26, 25].</td></tr></table></body></html>

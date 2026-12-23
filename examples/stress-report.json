@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "honest_top5": [
+    0.0597,
+    0.0582,
+    0.0564,
+    0.0563,
+    0.0521
+  ],
+  "sybil_target_gain_pct": 283.74,
+  "weight_copy_max_delta": 0.0056,
+  "collusion_boosted_gain_pct": 187.29,
+  "verdict": "Gaming pays under current parameters; tighten temperature/clip or add copy detection (see core.analyze) before testnet."
+}
