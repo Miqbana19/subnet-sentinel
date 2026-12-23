@@ -9,8 +9,8 @@ Source: hackquest.io/hackathons/2026-Bittensor-Global-Hackathon (read 24 Dec 202
 
 Deliverables:
 - [x] Project overview + track selection — README.md / PITCH.md
-- [x] GitHub repo + working prototype — this repo (needs push to GitHub Miqbana19)
-- [ ] Demo video / live walkthrough — record `demo` + `stress` terminal run
+- [x] GitHub repo + working prototype — this repo (pushed: github.com/Miqbana19/subnet-sentinel)
+- [x] Demo video — demo.mp4, GitHub release v1.0
 - [x] Testnet NetUID — Track 1 only, not required
 - [x] Short pitch — PITCH.md
 - [x] Pre-existing disclosure — new project, stated in README
